@@ -41,26 +41,28 @@ Puedes usar el archivo minimal.inf, suministrado con PunyInform, como punto de p
 
 El patrón general de un juego PunyInform es:
 
+=sfkjhsdkfjh=
+    Constant INITIAL_LOCATION_VALUE = ...;
+
+! Change "score" to "time" if you want time on the statusline
+Constant STATUSLINE_SCORE; Statusline score;
+
+! define library constants here
+
+Include "globals.h";
+
+! define your own global variables here
+
+! add extension routines and other library customizations here
+
+Include "puny.h";
+
+! add normal game code here
+
+[Initialise;
+  "Welcome to the game!";
+];
 
 
-`    Constante INITIAL_LOCATION_VALUE = ...;
-
-! Cambia "puntuación" por "tiempo" si quieres tiempo en la línea de estado
-Constant STATUSLINE_SCORE; Puntuación de la línea de estado;
-
-! defina las constantes de biblioteca aquí
-
-Include "globals.h"
-
-! defina aquí sus propias variables globales
-
-! añada rutinas de extensión y otras personalizaciones de la biblioteca aquí
-
-Include "puny.h"
-
-Añade el código normal del juego aquí
-
-[Inicializar;
- "¡Bienvenido al juego!";
-]`
+All library constants, including Story, Headline, MAX_SCORE, OBJECT_SCORE, ROOM_SCORE, NUMBER_TASKS, TASKS_PROVIDED, AMUSING_PROVIDED, MAX_CARRIED and SACK_OBJECT should be defined before including globals.h, if needed. The roles of these constants are documented in DM4.
 
