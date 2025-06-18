@@ -11,13 +11,13 @@ Francis por sus informes de problemas, consejos, pruebas, contribuciones de cód
 Gracias a David Kinder y Andrew Plotkin por su ayuda con los problemas del compilador y
 por compartir su profundo conocimiento del mismo. 
 Muchas gracias a Graham Nelson por crear el compilador y la biblioteca de Inform 6.</p>
-<div class="markdown-heading"><h1 class="heading-element">Introducción</h1><a id="user-content-introduction" class="anchor" aria-label="Permalink: Introduction" href="https://github.com/Kozelek/PunyInformES/wiki/manual#introduction"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
- is a library written in Inform 6 which allows authors to create text 
-adventures/interactive fiction using the Z-machine virtual machine.</p>
-<p>The main goal of PunyInform is to allow for games which are fast and 
-have a small memory footprint. This should make the games run well on 
-older architectures, such as the 8-bit computers of the 1980s. Our main 
-target is to make it suitable for games on the Commodore 64 using Ozmoo (<a href="https://github.com/johanberntsson/ozmoo">https://github.com/johanberntsson/ozmoo</a>)</p>
+<div class="markdown-heading"><h1 class="heading-element">Introducción</h1><a id="user-content-introduction" class="anchor" aria-label="Permalink: Introducción" href="https://github.com/Kozelek/PunyInformES/wiki/manual#introduction"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
+es una biblioteca escrita en Inform 6 que permite a los autores crear aventuras/ficción interactiva de texto 
+utilizando la máquina virtual Z-machine.</p>
+<p>El principal objetivo de PunyInform es que los juegos sean rápidos y 
+ocupen poca memoria. Esto debería hacer que los juegos funcionen bien en 
+arquitecturas antiguas, como los ordenadores de 8 bits de la década de 1980. Nuestro principal objetivo 
+es hacerlo adecuado para juegos en el Commodore 64 usando Ozmoo (<a href="https://github.com/johanberntsson/ozmoo">https://github.com/johanberntsson/ozmoo</a>)</p>
 <p>PunyInform is based on the Inform 6 standard library, developed by Graham Nelson. In this document DM4 refers to the <em>Inform</em> <em>Designer's Manual, 4th edition</em>, which is availble online at: <a href="http://www.inform-fiction.org/manual/html/index.html" rel="nofollow">http://www.inform-fiction.org/manual/html/index.html</a></p>
 <p>A PunyInform game can be compiled to Z-code version 3, 5 or 8 (z3, z5
  or z8), but not Glulx. To compile games using PunyInform, you need the 
