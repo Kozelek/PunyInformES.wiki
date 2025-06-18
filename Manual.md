@@ -41,26 +41,26 @@ Puedes usar el archivo minimal.inf, suministrado con PunyInform, como punto de p
 
 El patrón general de un juego PunyInform es:
 
-`
 
-    Constante INITIAL_LOCATION_VALUE = ...;
 
-! Cambia "puntuación" por "tiempo" si quieres tiempo en la línea de estado
-Constant STATUSLINE_SCORE; Puntuación de la línea de estado;
+`    Constante INITIAL_LOCATION_VALUE = ...;`
 
-! defina las constantes de biblioteca aquí
+`! Cambia "puntuación" por "tiempo" si quieres tiempo en la línea de estado`
+`Constant STATUSLINE_SCORE; Puntuación de la línea de estado;`
 
-Incluya "globals.h
+`! defina las constantes de biblioteca aquí`
 
-! defina aquí sus propias variables globales
+`Incluya "globals.h`
 
-! añada rutinas de extensión y otras personalizaciones de la biblioteca aquí
+`! defina aquí sus propias variables globales`
 
-Incluir "puny.h
+`! añada rutinas de extensión y otras personalizaciones de la biblioteca aquí`
 
-Añade el código normal del juego aquí
+`Incluir "puny.h`
 
-[Inicializar;
- "¡Bienvenido al juego!";
-]
-`
+`Añade el código normal del juego aquí`
+
+`[Inicializar;`
+ `"¡Bienvenido al juego!";`
+`]`
+
