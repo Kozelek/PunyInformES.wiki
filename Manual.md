@@ -43,24 +43,24 @@ El patrón general de un juego PunyInform es:
 
 
 
-`    Constante INITIAL_LOCATION_VALUE = ...;`
+`    Constante INITIAL_LOCATION_VALUE = ...;
 
-`! Cambia "puntuación" por "tiempo" si quieres tiempo en la línea de estado`
-`Constant STATUSLINE_SCORE; Puntuación de la línea de estado;`
+! Cambia "puntuación" por "tiempo" si quieres tiempo en la línea de estado
+Constant STATUSLINE_SCORE; Puntuación de la línea de estado;
 
-`! defina las constantes de biblioteca aquí`
+! defina las constantes de biblioteca aquí
 
-`Incluya "globals.h`
+Include "globals.h"
 
-`! defina aquí sus propias variables globales`
+! defina aquí sus propias variables globales
 
-`! añada rutinas de extensión y otras personalizaciones de la biblioteca aquí`
+! añada rutinas de extensión y otras personalizaciones de la biblioteca aquí
 
-`Incluir "puny.h`
+Include "puny.h"
 
-`Añade el código normal del juego aquí`
+Añade el código normal del juego aquí
 
-`[Inicializar;`
- `"¡Bienvenido al juego!";`
-`]`
+[Inicializar;
+ "¡Bienvenido al juego!";
+]`
 
