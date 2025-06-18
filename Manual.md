@@ -4,7 +4,8 @@ Una biblioteca de Inform para escribir aventuras de texto compactas y rápidas.
 
 Versión 1.0, 18 de junio de 2025
 
- 
+
+
 
 **PunyInform** fue concebido, diseñado y programado por Johan Berntsson y Fredrik Ramsberg.
 
@@ -27,3 +28,39 @@ Aparte de este manual, necesitas conocer dos documentos más, ambos disponibles 
 * Guía del Autor del Juego - los primeros capítulos de este documento (todos menos el capítulo de Optimización) es lectura requerida para cualquiera que escriba un juego PunyInform. El capítulo de optimización es recomendado si quieres proveer la mejor experiencia de usuario posible.
 
 * PunyInform QuickRef document - Un índice ordenado de todo lo incluido en el núcleo de la librería PunyInform (es decir, no las extensiones).
+
+## Comparación con la biblioteca estándar de Inform 6
+
+Un juego escrito en PunyInform es muy similar a un juego escrito con la librería estándar de Inform 6. Sin embargo, hay algunas diferencias que se documentan en esta sección.
+
+### Empezando
+
+Para compilar un juego, desempaqueta los archivos, coloca el binario del compilador de Inform 6 (Obtén el código fuente o un ejecutable en http://www.ifarchive.org/indexes/if-archiveXinfocomXcompilersXinform6.html) en el directorio base, y escribe por ejemplo inform6 +lib -v3 -s -e library_of_horror.inf (escribe inform6 -h2 para una explicación de todos los interruptores de la línea de comandos). PunyInform requiere al menos la versión v6.42 del compilador.
+
+Puedes usar el archivo minimal.inf, suministrado con PunyInform, como punto de partida para desarrollar un nuevo juego.
+
+El patrón general de un juego PunyInform es:
+
+`
+
+    Constante INITIAL_LOCATION_VALUE = ...;
+
+! Cambia "puntuación" por "tiempo" si quieres tiempo en la línea de estado
+Constant STATUSLINE_SCORE; Puntuación de la línea de estado;
+
+! defina las constantes de biblioteca aquí
+
+Incluya "globals.h
+
+! defina aquí sus propias variables globales
+
+! añada rutinas de extensión y otras personalizaciones de la biblioteca aquí
+
+Incluir "puny.h
+
+Añade el código normal del juego aquí
+
+[Inicializar;
+ "¡Bienvenido al juego!";
+]
+`
