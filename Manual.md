@@ -1,17 +1,17 @@
-<p><strong>PunyInform</strong></p>
-<p><em>An Inform library for writing compact and fast text adventures.</em></p>
-<p>Version 5.14, 10 June 2025</p>
+<p><strong>PunyInformES</strong></p>
+<p><em>Una biblioteca de Inform para escribir aventuras de texto compactas y rápidas.</em></p>
+<p>Version 1.0, 18 Junio 2025</p>
 <p> </p>
-<p>PunyInform was conceived, designed and coded by Johan Berntsson and Fredrik Ramsberg.</p>
-<p>Additional coding by Pablo Martinez and Tomas Öberg. Includes code from the Inform 6 standard library, by Graham Nelson.</p>
-<p>Thanks to Stefan Vogt, Jason Compton, John Wilson, Hugo Labrande, 
-Richard Fairweather, Adam Sommerfield, auraes, Hannesss and Garry 
-Francis for issue reporting, advice, testing, code contributions and 
-promotion. Thanks to David Kinder and Andrew Plotkin for helping out 
-with compiler issues and sharing their deep knowledge of the compiler. 
-Huge thanks to Graham Nelson for creating the Inform 6 compiler and 
-library in the first place.</p>
-<div class="markdown-heading"><h1 class="heading-element">Introduction</h1><a id="user-content-introduction" class="anchor" aria-label="Permalink: Introduction" href="https://github.com/johanberntsson/PunyInform/wiki/manual#introduction"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
+<p>PunyInform fue concebido, diseñado y codificado por Johan Berntsson y Fredrik Ramsberg.</p>
+<p>Codificación adicional por Pablo Martínez y Tomas Öberg. Incluye código de la biblioteca estándar de Inform 6, por Graham Nelson.</p>
+<p>PunyInformES es la traducción al castellano de PunyInform, por Pablo Martínez.</p>
+<p>Gracias a Stefan Vogt, Jason Compton, John Wilson, Hugo Labrande, 
+Richard Fairweather, Adam Sommerfield, auraes, Hannesss y Garry 
+Francis por sus informes de problemas, consejos, pruebas, contribuciones de código y promoción.
+Gracias a David Kinder y Andrew Plotkin por su ayuda con los problemas del compilador y
+por compartir su profundo conocimiento del mismo. 
+Muchas gracias a Graham Nelson por crear el compilador y la biblioteca de Inform 6.</p>
+<div class="markdown-heading"><h1 class="heading-element">Introducción</h1><a id="user-content-introduction" class="anchor" aria-label="Permalink: Introduction" href="https://github.com/Kozelek/PunyInformES/wiki/manual#introduction"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
  is a library written in Inform 6 which allows authors to create text 
 adventures/interactive fiction using the Z-machine virtual machine.</p>
 <p>The main goal of PunyInform is to allow for games which are fast and 
@@ -39,11 +39,11 @@ provide the best user experience possible.</p>
 <p>PunyInform QuickRef document - A neat index to everything included in the core PunyInform library (i.e. not the extensions).</p>
 </li>
 </ul>
-<div class="markdown-heading"><h1 class="heading-element">Comparison with the Inform 6 Standard Library</h1><a id="user-content-comparison-with-the-inform-6-standard-library" class="anchor" aria-label="Permalink: Comparison with the Inform 6 Standard Library" href="https://github.com/johanberntsson/PunyInform/wiki/manual#comparison-with-the-inform-6-standard-library"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>A
+<div class="markdown-heading"><h1 class="heading-element">Comparison with the Inform 6 Standard Library</h1><a id="user-content-comparison-with-the-inform-6-standard-library" class="anchor" aria-label="Permalink: Comparison with the Inform 6 Standard Library" href="https://github.com/Kozelek/PunyInformES/wiki/manual#comparison-with-the-inform-6-standard-library"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>A
  game written in PunyInform is very similar to a game written with the 
 Inform 6 standard library. However, there are some differences that are 
 documented in this section.</p>
-<div class="markdown-heading"><h2 class="heading-element">Getting Started</h2><a id="user-content-getting-started" class="anchor" aria-label="Permalink: Getting Started" href="https://github.com/johanberntsson/PunyInform/wiki/manual#getting-started"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>To compile a game, unpack the files, place the Inform 6 compiler binary (Get the source or an executable at <a href="http://www.ifarchive.org/indexes/if-archiveXinfocomXcompilersXinform6.html" rel="nofollow">http://www.ifarchive.org/indexes/if-archiveXinfocomXcompilersXinform6.html</a>) in the base directory, and type e.g. <code>inform6 +lib -v3 -s -e library_of_horror.inf</code> (type <code>inform6 -h2</code> for an explanation of all commandline switches). PunyInform requires at least version v6.42 of the compiler.</p>
+<div class="markdown-heading"><h2 class="heading-element">Getting Started</h2><a id="user-content-getting-started" class="anchor" aria-label="Permalink: Getting Started" href="https://github.com/Kozelek/PunyInformES/wiki/manual#getting-started"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>To compile a game, unpack the files, place the Inform 6 compiler binary (Get the source or an executable at <a href="http://www.ifarchive.org/indexes/if-archiveXinfocomXcompilersXinform6.html" rel="nofollow">http://www.ifarchive.org/indexes/if-archiveXinfocomXcompilersXinform6.html</a>) in the base directory, and type e.g. <code>inform6 +lib -v3 -s -e library_of_horror.inf</code> (type <code>inform6 -h2</code> for an explanation of all commandline switches). PunyInform requires at least version v6.42 of the compiler.</p>
 <p>You can use the minimal.inf file, supplied with PunyInform, as a starting point for developing a new game.</p>
 <p>The general pattern of a PunyInform game is:</p>
 <div class="snippet-clipboard-content notranslate position-relative overflow-auto"><pre class="notranslate"><code>    Constant INITIAL_LOCATION_VALUE = ...;
@@ -70,7 +70,7 @@ documented in this section.</p>
     </div></div><p>All library constants, including <code>Story, Headline, MAX_SCORE, OBJECT_SCORE, ROOM_SCORE, NUMBER_TASKS, TASKS_PROVIDED, AMUSING_PROVIDED, MAX_CARRIED</code> and <code>SACK_OBJECT</code> should be defined before including globals.h, if needed. The roles of these constants are documented in DM4.</p>
 <p>Library customization, such as supplying an entry point routine such as <code>PrintTask</code>, goes between the globals.h and puny.h inclusions.</p>
 <p>After including puny.h, you add game code and an <code>Initialise</code> routine, as in other Inform games.</p>
-<div class="markdown-heading"><h2 class="heading-element">Actions</h2><a id="user-content-actions" class="anchor" aria-label="Permalink: Actions" href="https://github.com/johanberntsson/PunyInform/wiki/manual#actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
+<div class="markdown-heading"><h2 class="heading-element">Actions</h2><a id="user-content-actions" class="anchor" aria-label="Permalink: Actions" href="https://github.com/Kozelek/PunyInformES/wiki/manual#actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
  has most of the actions that the standard library has, but they are 
 divided into four sets + the undo action. The basic set of actions is 
 part of the core library. Then there is a set of normal actions which 
@@ -80,7 +80,7 @@ OPTIONAL_EXTENDED_METAVERBS. OPTIONAL_PROVIDE_UNDO provides the undo
 verb (z5 and z8 only).  Finally, just as in the standard library, there 
 is a set of debug verbs, which can be enabled by defining the symbol 
 DEBUG.</p>
-<div class="markdown-heading"><h3 class="heading-element">The basic actions</h3><a id="user-content-the-basic-actions" class="anchor" aria-label="Permalink: The basic actions" href="https://github.com/johanberntsson/PunyInform/wiki/manual#the-basic-actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Normal
+<div class="markdown-heading"><h3 class="heading-element">The basic actions</h3><a id="user-content-the-basic-actions" class="anchor" aria-label="Permalink: The basic actions" href="https://github.com/Kozelek/PunyInformES/wiki/manual#the-basic-actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Normal
  actions: Answer, Ask, AskTo, AskFor, Attack, Close, Consult, Cut, Dig, 
 Disrobe, Drink, Drop, Eat, Enter, Examine, Exit, Fill, GetOff, Give, Go,
  Inv, Insert, Jump, JumpOver, Listen, Lock, Look, Open, Pull, Push, 
@@ -92,22 +92,22 @@ LookModeShort, NotifyOn, NotifyOff, Oops, OopsCorrection, Quit, Restart,
  triggered if the player types "shout", "scream" or "yell", or "shout 
 hello sailor" (with <code>consult_from</code> and <code>consult_words</code> pointing out the words the player wants to shout, or 0 if no words were given.)</p>
 <p>[*] The ShoutAt action is not present in the standard library. ShoutAt is triggered if the player types "shout at postman".</p>
-<div class="markdown-heading"><h3 class="heading-element">OPTIONAL_EXTENDED_VERBSET actions</h3><a id="user-content-optional_extended_verbset-actions" class="anchor" aria-label="Permalink: OPTIONAL_EXTENDED_VERBSET actions" href="https://github.com/johanberntsson/PunyInform/wiki/manual#optional_extended_verbset-actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Normal
+<div class="markdown-heading"><h3 class="heading-element">OPTIONAL_EXTENDED_VERBSET actions</h3><a id="user-content-optional_extended_verbset-actions" class="anchor" aria-label="Permalink: OPTIONAL_EXTENDED_VERBSET actions" href="https://github.com/Kozelek/PunyInformES/wiki/manual#optional_extended_verbset-actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Normal
  actions: Blow, Burn, Buy, Empty, EmptyT, GoIn, Kiss, Mild, No, Pray, 
 Set, SetTo, Sing, Sleep, Sorry, Strong, Squeeze, Swim, Swing, Taste, 
 Think, Wake, WakeOther, Wave, WaveHands, Yes.</p>
-<div class="markdown-heading"><h3 class="heading-element">OPTIONAL_EXTENDED_METAVERBS actions</h3><a id="user-content-optional_extended_metaverbs-actions" class="anchor" aria-label="Permalink: OPTIONAL_EXTENDED_METAVERBS actions" href="https://github.com/johanberntsson/PunyInform/wiki/manual#optional_extended_metaverbs-actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Meta actions: CommandsOn, CommandsOff, CommandsRead, Places, Objects, ScriptOn, ScriptOff, Verify.</p>
+<div class="markdown-heading"><h3 class="heading-element">OPTIONAL_EXTENDED_METAVERBS actions</h3><a id="user-content-optional_extended_metaverbs-actions" class="anchor" aria-label="Permalink: OPTIONAL_EXTENDED_METAVERBS actions" href="https://github.com/Kozelek/PunyInformES/wiki/manual#optional_extended_metaverbs-actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Meta actions: CommandsOn, CommandsOff, CommandsRead, Places, Objects, ScriptOn, ScriptOff, Verify.</p>
 <p>Note: Places and Objects can be disabled by defining the constant NO_PLACES.</p>
-<div class="markdown-heading"><h3 class="heading-element">DEBUG actions</h3><a id="user-content-debug-actions" class="anchor" aria-label="Permalink: DEBUG actions" href="https://github.com/johanberntsson/PunyInform/wiki/manual#debug-actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Meta actions: ActionsOn, ActionsOff, <strong>Debug</strong> *, Forest, GoNear, Goto, Pronouns, Purloin, RandomSeed, Rooms, RoutinesOn, RoutinesOff, Scope, TimersOn, TimersOff, Tree.</p>
+<div class="markdown-heading"><h3 class="heading-element">DEBUG actions</h3><a id="user-content-debug-actions" class="anchor" aria-label="Permalink: DEBUG actions" href="https://github.com/Kozelek/PunyInformES/wiki/manual#debug-actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Meta actions: ActionsOn, ActionsOff, <strong>Debug</strong> *, Forest, GoNear, Goto, Pronouns, Purloin, RandomSeed, Rooms, RoutinesOn, RoutinesOff, Scope, TimersOn, TimersOff, Tree.</p>
 <p>[*] The Debug action is not present in the standard library. It is 
 used to check which objects may need the reactive attribute, when using <code>OPTIONAL_MANUAL_REACTIVE</code>.</p>
-<div class="markdown-heading"><h3 class="heading-element">UNDO</h3><a id="user-content-undo" class="anchor" aria-label="Permalink: UNDO" href="https://github.com/johanberntsson/PunyInform/wiki/manual#undo"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Defining <code>OPTIONAL_PROVIDE_UNDO</code>
+<div class="markdown-heading"><h3 class="heading-element">UNDO</h3><a id="user-content-undo" class="anchor" aria-label="Permalink: UNDO" href="https://github.com/Kozelek/PunyInformES/wiki/manual#undo"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Defining <code>OPTIONAL_PROVIDE_UNDO</code>
  activates the 'undo' command, which can be used on interpreters that 
 support undo. This will also make the library mention undo as an option 
 if the player dies/loses. If DEATH_MENTION_UNDO is defined, the option 
 to use undo is always mentioned when the game ends, even if the player 
 has won. Note that undo is not supported in z3 games.</p>
-<div class="markdown-heading"><h3 class="heading-element">Implicit actions</h3><a id="user-content-implicit-actions" class="anchor" aria-label="Permalink: Implicit actions" href="https://github.com/johanberntsson/PunyInform/wiki/manual#implicit-actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform has two routines for performing implicit actions:</p>
+<div class="markdown-heading"><h3 class="heading-element">Implicit actions</h3><a id="user-content-implicit-actions" class="anchor" aria-label="Permalink: Implicit actions" href="https://github.com/Kozelek/PunyInformES/wiki/manual#implicit-actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform has two routines for performing implicit actions:</p>
 <ul>
 <li>
 <code>ImplicitGrabIfNotHeld(object)</code> - Take something if it isn't already held by the player.</li>
@@ -134,7 +134,7 @@ since this means that when <code>before</code> routines are run and even when th
 author, you typically solve this be adding a line like this at the start
  of any action routine which uses a <code>held</code> token: <code>if(ImplicitGrabIfNotHeld(noun)) rtrue;</code>.</p>
 <p>The game can turn off all implicit actions by setting <code>no_implicit_actions = true</code>.</p>
-<div class="markdown-heading"><h3 class="heading-element">Detecting implicit actions</h3><a id="user-content-detecting-implicit-actions" class="anchor" aria-label="Permalink: Detecting implicit actions" href="https://github.com/johanberntsson/PunyInform/wiki/manual#detecting-implicit-actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The
+<div class="markdown-heading"><h3 class="heading-element">Detecting implicit actions</h3><a id="user-content-detecting-implicit-actions" class="anchor" aria-label="Permalink: Detecting implicit actions" href="https://github.com/Kozelek/PunyInformES/wiki/manual#detecting-implicit-actions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The
  library can generate implicit actions, as described above. This can 
 even happen in two different circumstances - when the parser encounters a
  HELD token and the matched object isn't held, or when an action has 
@@ -166,7 +166,7 @@ input_direction
       "You're just not sure if it's safe to pick it up...";
 ],
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
-    </div></div><div class="markdown-heading"><h3 class="heading-element">Writing action routines</h3><a id="user-content-writing-action-routines" class="anchor" aria-label="Permalink: Writing action routines" href="https://github.com/johanberntsson/PunyInform/wiki/manual#writing-action-routines"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform uses a few tricks to make action routines more compact:</p>
+    </div></div><div class="markdown-heading"><h3 class="heading-element">Writing action routines</h3><a id="user-content-writing-action-routines" class="anchor" aria-label="Permalink: Writing action routines" href="https://github.com/Kozelek/PunyInformES/wiki/manual#writing-action-routines"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform uses a few tricks to make action routines more compact:</p>
 <ul>
 <li>
 <p>You can have the library print a message after the action routine ends, by returning a message#. I.e. <code>PrintMsg(MSG_DROP_DROPPED); return;</code> is equivalent to <code>return MSG_DROP_DROPPED;</code>.</p>
@@ -185,11 +185,11 @@ are run. Also note that a message number can be a constant holding a
 string, or a message number &gt; 1000 that you invented and which your 
 own <code>LibraryMessages</code> routine will print.</p>
 <p>When writing your own action routine, you are responsible for setting <code>scope_modified = true;</code> whenever you do something which may change what's in scope, regardless if you're using <code>OPTIONAL_MANUAL_SCOPE</code> or not.</p>
-<div class="markdown-heading"><h3 class="heading-element">Calling action routines</h3><a id="user-content-calling-action-routines" class="anchor" aria-label="Permalink: Calling action routines" href="https://github.com/johanberntsson/PunyInform/wiki/manual#calling-action-routines"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Due to the special handling described in <a href="https://github.com/johanberntsson/PunyInform/wiki/manual#writing-action-routines">Writing action routines</a>, you are adviced never to call action routines directly, e.g. instead of doing <code>LookSub();</code>, you're better off doing <code>&lt;Look&gt;;</code>,
+<div class="markdown-heading"><h3 class="heading-element">Calling action routines</h3><a id="user-content-calling-action-routines" class="anchor" aria-label="Permalink: Calling action routines" href="https://github.com/Kozelek/PunyInformES/wiki/manual#calling-action-routines"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Due to the special handling described in <a href="https://github.com/Kozelek/PunyInformES/wiki/manual#writing-action-routines">Writing action routines</a>, you are adviced never to call action routines directly, e.g. instead of doing <code>LookSub();</code>, you're better off doing <code>&lt;Look&gt;;</code>,
  as this will ensure before- and after-routines are run as per the 
 normal rules, and any messages the routine means to print will be 
 printed.</p>
-<div class="markdown-heading"><h2 class="heading-element">Moving Objects</h2><a id="user-content-moving-objects" class="anchor" aria-label="Permalink: Moving Objects" href="https://github.com/johanberntsson/PunyInform/wiki/manual#moving-objects"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If you move an object into the player's possession in your own code, like <code>move Screwdriver to player;</code>, you should always do <code>update_moved = true;</code>. This is necessary to have PunyInform update the <code>moved</code>
+<div class="markdown-heading"><h2 class="heading-element">Moving Objects</h2><a id="user-content-moving-objects" class="anchor" aria-label="Permalink: Moving Objects" href="https://github.com/Kozelek/PunyInformES/wiki/manual#moving-objects"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If you move an object into the player's possession in your own code, like <code>move Screwdriver to player;</code>, you should always do <code>update_moved = true;</code>. This is necessary to have PunyInform update the <code>moved</code>
  attribute and, when applicable, score points for the object being 
 picked up. If you issue a ##Take action or some action that does an 
 implicit take, you don't need to bother with this.</p>
@@ -198,7 +198,7 @@ implicit take, you don't need to bother with this.</p>
  the player, and vice versa). Library routines like PlayerTo and all 
 action routines do this whenever they do any of this.</p>
 <p>Note that when writing your own action routines, you are responsible for setting <code>scope_modified = true;</code> whenever you do something which may change what's in scope, regardless if you're using <code>OPTIONAL_MANUAL_SCOPE</code> or not.</p>
-<div class="markdown-heading"><h2 class="heading-element">Floating Objects</h2><a id="user-content-floating-objects" class="anchor" aria-label="Permalink: Floating Objects" href="https://github.com/johanberntsson/PunyInform/wiki/manual#floating-objects"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Just
+<div class="markdown-heading"><h2 class="heading-element">Floating Objects</h2><a id="user-content-floating-objects" class="anchor" aria-label="Permalink: Floating Objects" href="https://github.com/Kozelek/PunyInformES/wiki/manual#floating-objects"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Just
  like the Inform 6 library, PunyInform expects the found_in property to 
 hold either a routine or an array of values. If it's an array of values,
  each value can be either:</p>
@@ -210,7 +210,7 @@ hold either a routine or an array of values. If it's an array of values,
 </ul>
 <p>The modern-day Inform 6 library supports all of these cases, but DM4 doesn't mention the option of using a class.</p>
 <p>Also, just like the Inform 6 library, giving a floating object the attribute <code>absent</code> overrides all of this and makes the object non-present in all rooms.</p>
-<div class="markdown-heading"><h2 class="heading-element">Animate Objects</h2><a id="user-content-animate-objects" class="anchor" aria-label="Permalink: Animate Objects" href="https://github.com/johanberntsson/PunyInform/wiki/manual#animate-objects"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If
+<div class="markdown-heading"><h2 class="heading-element">Animate Objects</h2><a id="user-content-animate-objects" class="anchor" aria-label="Permalink: Animate Objects" href="https://github.com/Kozelek/PunyInformES/wiki/manual#animate-objects"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If
  you want to allow the player to take certain animate objects, you can 
 add an entry point routine called DisallowTakeAnimate which accepts one 
 parameter and have it return false if the parameter value is one of 
@@ -219,7 +219,7 @@ those objects. I.e:</p>
     if (p_object ofclass Puppy) rfalse;
 ];
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
-    </div></div><div class="markdown-heading"><h2 class="heading-element">Articles</h2><a id="user-content-articles" class="anchor" aria-label="Permalink: Articles" href="https://github.com/johanberntsson/PunyInform/wiki/manual#articles"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform,
+    </div></div><div class="markdown-heading"><h2 class="heading-element">Articles</h2><a id="user-content-articles" class="anchor" aria-label="Permalink: Articles" href="https://github.com/Kozelek/PunyInformES/wiki/manual#articles"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform,
  unlike the Inform standard library, will not figure out when an object 
 should have the indefinite article "an". You need to specify it using 
 the <code>article</code> property every time it should be "an". Example:</p>
@@ -229,7 +229,7 @@ the <code>article</code> property every time it should be "an". Example:</p>
 		article "an";
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
     </div></div><p>Another difference is that PunyInform doesn't support the <code>articles</code> (note the s) property. This was only added to the Inform library because it's useful for some languages other than English.</p>
-<div class="markdown-heading"><h2 class="heading-element">Plural</h2><a id="user-content-plural" class="anchor" aria-label="Permalink: Plural" href="https://github.com/johanberntsson/PunyInform/wiki/manual#plural"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
+<div class="markdown-heading"><h2 class="heading-element">Plural</h2><a id="user-content-plural" class="anchor" aria-label="Permalink: Plural" href="https://github.com/Kozelek/PunyInformES/wiki/manual#plural"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
  can handle objects which share names, as long as they don't share all 
 names, e.g. a blue book and a red book are okay. PunyInform does not 
 offer support for indistinguishable objects, but it's possible to 
@@ -259,7 +259,7 @@ Dropped.
 red book: Taken.
 blue book: Taken.
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
-    </div></div><div class="markdown-heading"><h2 class="heading-element">Inventory</h2><a id="user-content-inventory" class="anchor" aria-label="Permalink: Inventory" href="https://github.com/johanberntsson/PunyInform/wiki/manual#inventory"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform supports two ways of printing player inventory:</p>
+    </div></div><div class="markdown-heading"><h2 class="heading-element">Inventory</h2><a id="user-content-inventory" class="anchor" aria-label="Permalink: Inventory" href="https://github.com/Kozelek/PunyInformES/wiki/manual#inventory"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform supports two ways of printing player inventory:</p>
 <ul>
 <li>Wide mode: all objects are printed as one long line of text</li>
 <li>Tall mode: each object is printed on a line of of its own, indented</li>
@@ -268,7 +268,7 @@ blue book: Taken.
  Set it to 0 for tall mode or 1 for wide mode. If you want to allow the 
 player to control this with commands "inventory wide" and "inventory 
 tall", define the constant <code>OPTIONAL_FLEXIBLE_INVENTORY</code>. Unlike the standard library, switching modes is handled by the <code>##Inv</code> action - there are no actions just for switching mode.</p>
-<div class="markdown-heading"><h2 class="heading-element">list_together and LanguageNumber</h2><a id="user-content-list_together-and-languagenumber" class="anchor" aria-label="Permalink: list_together and LanguageNumber" href="https://github.com/johanberntsson/PunyInform/wiki/manual#list_together-and-languagenumber"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The
+<div class="markdown-heading"><h2 class="heading-element">list_together and LanguageNumber</h2><a id="user-content-list_together-and-languagenumber" class="anchor" aria-label="Permalink: list_together and LanguageNumber" href="https://github.com/Kozelek/PunyInformES/wiki/manual#list_together-and-languagenumber"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The
  library has optional support for listing similar objects together when 
 listing objects in room descriptions, inventory etc. To use this, define
  <code>OPTIONAL_LIST_TOGETHER</code>. If you want the library to print numbers using words, i.e. "three books", you must also define <code>OPTIONAL_LANGUAGE_NUMBER</code>. This defines the library routine <code>LanguageNumber(n)</code>, which you can also use in your own code. If you have defined <code>DIALECT_US</code>, LanguageNumber will take it into account.</p>
@@ -277,8 +277,8 @@ listing objects in room descriptions, inventory etc. To use this, define
  can be used. The library doesn't really support indistiguishable 
 objects, but can be made to support it, with some limitations. See file 
 howto/indistinguishable.inf for an example of how to do this.</p>
-<p>Note: <code>OPTIONAL_LANGUAGE_NUMBER</code> and <code>OPTIONAL_ALLOW_WRITTEN_NUMBERS</code> have some overlap. If you define both, the cost is 32 bytes less than what is stated in the chapter <a href="https://github.com/johanberntsson/PunyInform/wiki/manual#Customizing-the-library">Customizing the library</a>.</p>
-<div class="markdown-heading"><h2 class="heading-element">Printing the Contents of an Object</h2><a id="user-content-printing-the-contents-of-an-object" class="anchor" aria-label="Permalink: Printing the Contents of an Object" href="https://github.com/johanberntsson/PunyInform/wiki/manual#printing-the-contents-of-an-object"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The standard library provides the routine <code>WriteListFrom()</code>. PunyInform provides <code>PrintContents()</code>
+<p>Note: <code>OPTIONAL_LANGUAGE_NUMBER</code> and <code>OPTIONAL_ALLOW_WRITTEN_NUMBERS</code> have some overlap. If you define both, the cost is 32 bytes less than what is stated in the chapter <a href="https://github.com/Kozelek/PunyInformES/wiki/manual#Customizing-the-library">Customizing the library</a>.</p>
+<div class="markdown-heading"><h2 class="heading-element">Printing the Contents of an Object</h2><a id="user-content-printing-the-contents-of-an-object" class="anchor" aria-label="Permalink: Printing the Contents of an Object" href="https://github.com/Kozelek/PunyInformES/wiki/manual#printing-the-contents-of-an-object"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The standard library provides the routine <code>WriteListFrom()</code>. PunyInform provides <code>PrintContents()</code>
  instead. While not quite as versatile as WriteListFrom, it's meant to 
 be easy to use, easy to remember how to use, and powerful enough to 
 cover the needs for most situations. This is how it works:</p>
@@ -349,22 +349,22 @@ Return value:
         ],
 ...
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
-    </div></div><div class="markdown-heading"><h2 class="heading-element">Giving Orders</h2><a id="user-content-giving-orders" class="anchor" aria-label="Permalink: Giving Orders" href="https://github.com/johanberntsson/PunyInform/wiki/manual#giving-orders"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>When
+    </div></div><div class="markdown-heading"><h2 class="heading-element">Giving Orders</h2><a id="user-content-giving-orders" class="anchor" aria-label="Permalink: Giving Orders" href="https://github.com/Kozelek/PunyInformES/wiki/manual#giving-orders"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>When
  giving an order to an non-player character, for example "john, give me 
 the hammer", then only single, sufficiently specified objects are 
 allowed in the command. Commands such as "john, take all" or "john, take
  the ball" (when there is more than one ball available, which would 
 normally prompt a disambiguation question) are not allowed and will 
 cause the game to ask you to be more specific.</p>
-<div class="markdown-heading"><h2 class="heading-element">Changing the Player</h2><a id="user-content-changing-the-player" class="anchor" aria-label="Permalink: Changing the Player" href="https://github.com/johanberntsson/PunyInform/wiki/manual#changing-the-player"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>A PunyInform game by default defines an object <code>selfobj</code> representing the player, and sets the <code>player</code>
+<div class="markdown-heading"><h2 class="heading-element">Changing the Player</h2><a id="user-content-changing-the-player" class="anchor" aria-label="Permalink: Changing the Player" href="https://github.com/Kozelek/PunyInformES/wiki/manual#changing-the-player"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>A PunyInform game by default defines an object <code>selfobj</code> representing the player, and sets the <code>player</code>
  variable to this object, but the game author can define their own 
 customized player object, or even switch player objects mid-game. By 
 setting <code>CUSTOM_PLAYER_OBJECT</code> to an object, the game will set <code>player</code> to this object instead, and never create the default player object. For an example on how to switch <code>player</code> mid-game, see the change_player.inf file in the howto folder.</p>
-<div class="markdown-heading"><h2 class="heading-element">Capacity</h2><a id="user-content-capacity" class="anchor" aria-label="Permalink: Capacity" href="https://github.com/johanberntsson/PunyInform/wiki/manual#capacity"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The <code>capacity</code> property doesn't have a default value in PunyInform. To check the capacity of an object, call <code>ObjectCapacity(object)</code>.
+<div class="markdown-heading"><h2 class="heading-element">Capacity</h2><a id="user-content-capacity" class="anchor" aria-label="Permalink: Capacity" href="https://github.com/Kozelek/PunyInformES/wiki/manual#capacity"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The <code>capacity</code> property doesn't have a default value in PunyInform. To check the capacity of an object, call <code>ObjectCapacity(object)</code>.
  If the object has a value, it's returned (unless the value is a 
 routine, in which case it is executed and the return value is returned).
  If the object doesn't have a value for capacity, the value <code>DEFAULT_CAPACITY</code> is returned. This value is 100, unless you have defined it to be something else.</p>
-<div class="markdown-heading"><h2 class="heading-element">Doors</h2><a id="user-content-doors" class="anchor" aria-label="Permalink: Doors" href="https://github.com/johanberntsson/PunyInform/wiki/manual#doors"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><div class="markdown-heading"><h3 class="heading-element">Simple doors</h3><a id="user-content-simple-doors" class="anchor" aria-label="Permalink: Simple doors" href="https://github.com/johanberntsson/PunyInform/wiki/manual#simple-doors"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
+<div class="markdown-heading"><h2 class="heading-element">Doors</h2><a id="user-content-doors" class="anchor" aria-label="Permalink: Doors" href="https://github.com/Kozelek/PunyInformES/wiki/manual#doors"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><div class="markdown-heading"><h3 class="heading-element">Simple doors</h3><a id="user-content-simple-doors" class="anchor" aria-label="Permalink: Simple doors" href="https://github.com/Kozelek/PunyInformES/wiki/manual#simple-doors"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
  supports defining doors just the way it's described in DM4. In addition
  to this, PunyInform supports a more convenient way to define a door. To
  enable it, define the constant <code>OPTIONAL_SIMPLE_DOORS</code>. This means two new mechanims come into play:</p>
@@ -404,7 +404,7 @@ routine, in which case it is executed and the return value is returned).
 bytes to the library size, but it saves 22 bytes per door which uses 
 both of the features. So if you use these features for at least four 
 doors, they save space.</p>
-<div class="markdown-heading"><h3 class="heading-element">DoorTo and DoorDir Routines</h3><a id="user-content-doorto-and-doordir-routines" class="anchor" aria-label="Permalink: DoorTo and DoorDir Routines" href="https://github.com/johanberntsson/PunyInform/wiki/manual#doorto-and-doordir-routines"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>With
+<div class="markdown-heading"><h3 class="heading-element">DoorTo and DoorDir Routines</h3><a id="user-content-doorto-and-doordir-routines" class="anchor" aria-label="Permalink: DoorTo and DoorDir Routines" href="https://github.com/Kozelek/PunyInformES/wiki/manual#doorto-and-doordir-routines"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>With
  the inclusion of Simple Doors, it becomes harder for game authors to 
 figure out where a certain door leads, or in which direction it lies. To
  help with this, the library provides two new routines:</p>
@@ -418,7 +418,7 @@ reply saying why it's not possible to go through the door.</li>
 <code>DoorDir(door_object)</code>: returns the direction in which the door lies.</li>
 </ul>
 <p>These routines work for regular doors as well as simple doors.</p>
-<div class="markdown-heading"><h3 class="heading-element">The with_key Property</h3><a id="user-content-the-with_key-property" class="anchor" aria-label="Permalink: The with_key Property" href="https://github.com/johanberntsson/PunyInform/wiki/manual#the-with_key-property"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Just as in the standard library, you can use the <code>with_key</code>
+<div class="markdown-heading"><h3 class="heading-element">The with_key Property</h3><a id="user-content-the-with_key-property" class="anchor" aria-label="Permalink: The with_key Property" href="https://github.com/Kozelek/PunyInformES/wiki/manual#the-with_key-property"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Just as in the standard library, you can use the <code>with_key</code>
  property to say which key fits the lock for a lockable object. As an 
 alternative to specifying an object as a value, PunyInform allows you to
  specify a routine. The routine should return false or the object id of 
@@ -433,7 +433,7 @@ the key that fits the lock. When this routine is called, <code>second</code> hol
     has static door lockable locked; 
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
     </div></div><p>Note: Of course PunyInform also supports the standard way of using <code>with_key</code>, like: <code>with_key RedKey,</code></p>
-<div class="markdown-heading"><h2 class="heading-element">Daemons and Timers</h2><a id="user-content-daemons-and-timers" class="anchor" aria-label="Permalink: Daemons and Timers" href="https://github.com/johanberntsson/PunyInform/wiki/manual#daemons-and-timers"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Property <code>daemon</code> is an alias for property <code>time_out</code>.
+<div class="markdown-heading"><h2 class="heading-element">Daemons and Timers</h2><a id="user-content-daemons-and-timers" class="anchor" aria-label="Permalink: Daemons and Timers" href="https://github.com/Kozelek/PunyInformES/wiki/manual#daemons-and-timers"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Property <code>daemon</code> is an alias for property <code>time_out</code>.
  This means you can't have a daemon and a timer on the same object. If 
 you want both, put one of them in another object, possibly a dummy 
 object whose only purpose is to hold the timer/daemon.</p>
@@ -442,7 +442,7 @@ object whose only purpose is to hold the timer/daemon.</p>
 objects with daemons/timers. A lower number means the daemon/timer will 
 execute earlier. The default value is 100. Note that this number should 
 not be changed while a daemon or timer is running.</p>
-<div class="markdown-heading"><h2 class="heading-element">The reactive Attribute</h2><a id="user-content-the-reactive-attribute" class="anchor" aria-label="Permalink: The reactive Attribute" href="https://github.com/johanberntsson/PunyInform/wiki/manual#the-reactive-attribute"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>NOTE:
+<div class="markdown-heading"><h2 class="heading-element">The reactive Attribute</h2><a id="user-content-the-reactive-attribute" class="anchor" aria-label="Permalink: The reactive Attribute" href="https://github.com/Kozelek/PunyInformES/wiki/manual#the-reactive-attribute"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>NOTE:
  This section deals with an optimization you may want to perform before 
 releasing a game. You can safely skip it while learning PunyInform and 
 return to it when you're close to releasing a game, or not at all.</p>
@@ -478,7 +478,7 @@ attribute to the class instead.</p>
 their own routines. If you don't set them to anything (typically done in
  <code>Initialise</code>), there is no need to give the player object the <code>reactive</code> attribute. If you do, you will lose it from the debug report, but each turn of the game will also be (slightly) slower.</p>
 <p>Note: If you define <code>OPTIONAL_MANUAL_REACTIVE</code> and you have an object which has a <code>react_before</code> routine but doesn't have the <code>reactive</code> attribute, its <code>react_before</code> routine will never be run. Same thing with <code>react_after</code>, <code>each_turn</code>, <code>add_to_scope</code> and <code>parse_name</code>.</p>
-<div class="markdown-heading"><h2 class="heading-element">Statusline</h2><a id="user-content-statusline" class="anchor" aria-label="Permalink: Statusline" href="https://github.com/johanberntsson/PunyInform/wiki/manual#statusline"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Unless
+<div class="markdown-heading"><h2 class="heading-element">Statusline</h2><a id="user-content-statusline" class="anchor" aria-label="Permalink: Statusline" href="https://github.com/Kozelek/PunyInformES/wiki/manual#statusline"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Unless
  you start replacing routines (and avoid the z3 format) a PunyInform 
 game always shows a statusline. You can select between two different 
 types of statusline:</p>
@@ -503,7 +503,7 @@ between displaying time or score. For z5 and z8 games, PunyInform has
 its own implementation of the statusline, and it differs a bit from the 
 standard library's implementation:</p>
 <ul>
-<li>The statusline routine is responsible for printing newline characters when the game starts. See <a href="https://github.com/johanberntsson/PunyInform/wiki/manual#drawstatusline-printing-newlines">DrawStatusLine: Printing newlines</a>.</li>
+<li>The statusline routine is responsible for printing newline characters when the game starts. See <a href="https://github.com/Kozelek/PunyInformES/wiki/manual#drawstatusline-printing-newlines">DrawStatusLine: Printing newlines</a>.</li>
 <li>The statusline is printed using a lot fewer instructions, making it render noticably faster on slow machines.</li>
 <li>PunyInform's statusline routine can be made to print the new 
 contents of the statusline without printing spaces over the old contents
@@ -519,7 +519,7 @@ statusline.</li>
 <li>The game can remove the score from the statusline by defining <code>OPTIONAL_SL_NO_SCORE</code>. Also, this happens automatically if the game defines <code>NO_SCORE</code>.</li>
 <li>The game can remove the number of moves from the statusline by defining <code>OPTIONAL_SL_NO_MOVES</code>.</li>
 </ul>
-<div class="markdown-heading"><h3 class="heading-element">DrawStatusLine: Printing newlines</h3><a id="user-content-drawstatusline-printing-newlines" class="anchor" aria-label="Permalink: DrawStatusLine: Printing newlines" href="https://github.com/johanberntsson/PunyInform/wiki/manual#drawstatusline-printing-newlines"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Note that <code>DrawStatusLine</code> has a requirement in PunyInform, which it lacks in the standard library. If called with <code>DrawStatusLine(true)</code>,
+<div class="markdown-heading"><h3 class="heading-element">DrawStatusLine: Printing newlines</h3><a id="user-content-drawstatusline-printing-newlines" class="anchor" aria-label="Permalink: DrawStatusLine: Printing newlines" href="https://github.com/Kozelek/PunyInformES/wiki/manual#drawstatusline-printing-newlines"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Note that <code>DrawStatusLine</code> has a requirement in PunyInform, which it lacks in the standard library. If called with <code>DrawStatusLine(true)</code>,
  it must print the number of newline characters required to make sure 
 the initial text of the game isn't accidentally covered by the 
 statusline. E.g. for a statusline routine that shows a statusline which 
@@ -534,7 +534,7 @@ called. Thus, if you want to get rid of the statusline altogether, you
 may replace the statusline routine with a routine like this:</p>
 <div class="snippet-clipboard-content notranslate position-relative overflow-auto"><pre class="notranslate"><code>[ DrawStatusLine x; x = 0; ]; ! Must accept one parameter. Assignment to get rid of compiler warning
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
-    </div></div><div class="markdown-heading"><h2 class="heading-element">Scoring</h2><a id="user-content-scoring" class="anchor" aria-label="Permalink: Scoring" href="https://github.com/johanberntsson/PunyInform/wiki/manual#scoring"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Scoring works as in DM4, but it divided into three parts:</p>
+    </div></div><div class="markdown-heading"><h2 class="heading-element">Scoring</h2><a id="user-content-scoring" class="anchor" aria-label="Permalink: Scoring" href="https://github.com/Kozelek/PunyInformES/wiki/manual#scoring"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Scoring works as in DM4, but it divided into three parts:</p>
 <ul>
 <li>Basic scoring using the <code>score</code> variable and the <code>MAX_SCORE</code> constant</li>
 <li>Scoring using the <code>scored</code> attribute and the <code>OBJECT_SCORE</code> and <code>ROOM_SCORE</code> constants, enabled by <code>OPTIONAL_SCORED</code>
@@ -552,12 +552,12 @@ library).</p>
 score is displayed on the statusline. The interpreter is responsible for
  showing the statusline in z3, and it can't be made not to show a value 
 for score, unless it is set to show the time on the statusline. If the 
-constant <code>NO_SCORE</code> is defined, the value of this constant (default is 0) is shown as the score on the statusline. Also see chapter <a href="https://github.com/johanberntsson/PunyInform/wiki/manual#Statusline">Statusline</a></p>
-<div class="markdown-heading"><h2 class="heading-element">Moves / Turns</h2><a id="user-content-moves--turns" class="anchor" aria-label="Permalink: Moves / Turns" href="https://github.com/johanberntsson/PunyInform/wiki/manual#moves--turns"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The global variable <code>turns</code>
+constant <code>NO_SCORE</code> is defined, the value of this constant (default is 0) is shown as the score on the statusline. Also see chapter <a href="https://github.com/Kozelek/PunyInformES/wiki/manual#Statusline">Statusline</a></p>
+<div class="markdown-heading"><h2 class="heading-element">Moves / Turns</h2><a id="user-content-moves--turns" class="anchor" aria-label="Permalink: Moves / Turns" href="https://github.com/Kozelek/PunyInformES/wiki/manual#moves--turns"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The global variable <code>turns</code>
  has the value -1 until the first turn starts. This allows user-supplied
  code being invoked during initialization and the first room description
  to act differently based on this.</p>
-<div class="markdown-heading"><h2 class="heading-element">Library Messages and Customization</h2><a id="user-content-library-messages-and-customization" class="anchor" aria-label="Permalink: Library Messages and Customization" href="https://github.com/johanberntsson/PunyInform/wiki/manual#library-messages-and-customization"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>All system messages that can be replaced can be found in the file messages.h.</p>
+<div class="markdown-heading"><h2 class="heading-element">Library Messages and Customization</h2><a id="user-content-library-messages-and-customization" class="anchor" aria-label="Permalink: Library Messages and Customization" href="https://github.com/Kozelek/PunyInformES/wiki/manual#library-messages-and-customization"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>All system messages that can be replaced can be found in the file messages.h.</p>
 <p>PunyInform uses two forms of library messages: static strings and complex messages. A typical static string is <code>"Taken."</code>.
  If a message has parts that vary, if the same message should be shared 
 by several different message identifiers, or a newline should NOT be 
@@ -587,7 +587,7 @@ in the range 1000-1299 and provide a <code>LibraryMessages</code> routine to han
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
     </div></div><p>The <code>LibraryMessages</code> routine takes three arguments - a message identifier (<code>p_msg</code>) and two optional arguments  (<code>p_arg_1</code> and <code>p_arg_2</code>) which a few messages use. The return value of this routine is unimportant. To avoid getting compiler warnings for <code>p_arg_1</code> and <code>p_arg_2</code> not being used, you may want to do <code>p_arg_1 = p_arg_2;</code> at one place in your code where it doesn't affect anything, like just before the <code>print_ret</code> in the example above.</p>
 <p>IMPORTANT: If you have defined a constant to replace a certain error message with a complex message, you <em>have to</em> print something for this message.</p>
-<div class="markdown-heading"><h2 class="heading-element">Direction Handling</h2><a id="user-content-direction-handling" class="anchor" aria-label="Permalink: Direction Handling" href="https://github.com/johanberntsson/PunyInform/wiki/manual#direction-handling"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The
+<div class="markdown-heading"><h2 class="heading-element">Direction Handling</h2><a id="user-content-direction-handling" class="anchor" aria-label="Permalink: Direction Handling" href="https://github.com/Kozelek/PunyInformES/wiki/manual#direction-handling"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The
  Compass and the twelve direction objects, as described in DM4, are not 
 available in PunyInform. Instead, there is a single object called <code>Directions</code> and two global variables called <code>selected_direction</code> and <code>selected_direction_index</code>.
  Another difference is that PunyInform lacks support for the directions 
@@ -617,7 +617,7 @@ print (string) direction_name_array--&gt;selected_direction_index;
  This is useful if you're writing a library extension and want to 
 iterate over all directions in a safe manner. Please note that the 
 directions are stored in element 1, 2, 3 .. <code>DIRECTION_COUNT</code> in these arrays.</p>
-<div class="markdown-heading"><h3 class="heading-element">Fake Direction Objects.</h3><a id="user-content-fake-direction-objects" class="anchor" aria-label="Permalink: Fake Direction Objects." href="https://github.com/johanberntsson/PunyInform/wiki/manual#fake-direction-objects"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>For each direction, there is also a fake direction object: <code>FAKE_N_OBJ</code>, <code>FAKE_SW_OBJ</code>, <code>FAKE_OUT_OBJ</code>
+<div class="markdown-heading"><h3 class="heading-element">Fake Direction Objects.</h3><a id="user-content-fake-direction-objects" class="anchor" aria-label="Permalink: Fake Direction Objects." href="https://github.com/Kozelek/PunyInformES/wiki/manual#fake-direction-objects"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>For each direction, there is also a fake direction object: <code>FAKE_N_OBJ</code>, <code>FAKE_SW_OBJ</code>, <code>FAKE_OUT_OBJ</code>
  etc. If you need to generate an action in code which has a direction in
  it, this requires using the corresponding fake direction object, like 
 this:</p>
@@ -637,13 +637,13 @@ these constants and sets selected_direction and selected_direction_index
  properly.</p>
 <p><em>Note</em>: The <em>only</em> use for the fake direction objects is when issuing actions in code as outlined above.</p>
 <p>Note that <code>AllowPushDir</code> isn't supported. See the pushdir.inf file in the howto folder for an example on how to implement pushing in PunyInform.</p>
-<div class="markdown-heading"><h3 class="heading-element">Disabling Directions</h3><a id="user-content-disabling-directions" class="anchor" aria-label="Permalink: Disabling Directions" href="https://github.com/johanberntsson/PunyInform/wiki/manual#disabling-directions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If you (perhaps temporarily) don't want the game to recognize the standard directions, you can set the global variable <code>normal_directions_enabled</code> to false.</p>
-<div class="markdown-heading"><h3 class="heading-element">Ship Directions</h3><a id="user-content-ship-directions" class="anchor" aria-label="Permalink: Ship Directions" href="https://github.com/johanberntsson/PunyInform/wiki/manual#ship-directions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If you define the constant <code>OPTIONAL_SHIP_DIRECTIONS</code>,
+<div class="markdown-heading"><h3 class="heading-element">Disabling Directions</h3><a id="user-content-disabling-directions" class="anchor" aria-label="Permalink: Disabling Directions" href="https://github.com/Kozelek/PunyInformES/wiki/manual#disabling-directions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If you (perhaps temporarily) don't want the game to recognize the standard directions, you can set the global variable <code>normal_directions_enabled</code> to false.</p>
+<div class="markdown-heading"><h3 class="heading-element">Ship Directions</h3><a id="user-content-ship-directions" class="anchor" aria-label="Permalink: Ship Directions" href="https://github.com/Kozelek/PunyInformES/wiki/manual#ship-directions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If you define the constant <code>OPTIONAL_SHIP_DIRECTIONS</code>,
  the parser will recognize 'fore' and 'f' as synonyms for north, 'aft' 
 and 'a' as synonyms for south, 'port' and 'p' as synonyms for west, and 
 'starboard' and 'sb' as synonyms for east.</p>
 <p>If you (temporarily) don't want the game to recognize ship directions, you can set the global variable <code>ship_directions_enabled</code> to false.</p>
-<div class="markdown-heading"><h2 class="heading-element">Look</h2><a id="user-content-look" class="anchor" aria-label="Permalink: Look" href="https://github.com/johanberntsson/PunyInform/wiki/manual#look"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>When
+<div class="markdown-heading"><h2 class="heading-element">Look</h2><a id="user-content-look" class="anchor" aria-label="Permalink: Look" href="https://github.com/Kozelek/PunyInformES/wiki/manual#look"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>When
  performing a Look action, PunyInform, just like the standard library, 
 prints the room name, a newline and then the description of the room, 
 held in the <code>description</code> property.</p>
@@ -678,13 +678,13 @@ was released, but newer versions of the Inform 6 library are actually
 smarter than the DM4 says and will look at which properties are provided
  and act accordingly. For PunyInform, whenever you have problems getting
  the results you want using <code>when_on</code>, <code>when_open</code> etc, write the logic you like in a <code>describe</code> routine instead. That way you can make it work exactly the way you want.</p>
-<div class="markdown-heading"><h2 class="heading-element">Box Statements and Menus</h2><a id="user-content-box-statements-and-menus" class="anchor" aria-label="Permalink: Box Statements and Menus" href="https://github.com/johanberntsson/PunyInform/wiki/manual#box-statements-and-menus"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The
+<div class="markdown-heading"><h2 class="heading-element">Box Statements and Menus</h2><a id="user-content-box-statements-and-menus" class="anchor" aria-label="Permalink: Box Statements and Menus" href="https://github.com/Kozelek/PunyInformES/wiki/manual#box-statements-and-menus"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The
  box statement is not available in version 3 games, and the usual menu 
 extensions will not work either since version 3 games lack cursor 
 control commands. Instead PunyInform provides an extension that 
 approximates this functionality. See the Extensions section for more 
 detail.</p>
-<div class="markdown-heading"><h2 class="heading-element">Scope</h2><a id="user-content-scope" class="anchor" aria-label="Permalink: Scope" href="https://github.com/johanberntsson/PunyInform/wiki/manual#scope"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Scope
+<div class="markdown-heading"><h2 class="heading-element">Scope</h2><a id="user-content-scope" class="anchor" aria-label="Permalink: Scope" href="https://github.com/Kozelek/PunyInformES/wiki/manual#scope"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Scope
  in a text adventure means which objects an actor, usually the player, 
 can currently interact with. This includes physical objects like the 
 player object, furniture etc, but also abstract objects such as the 
@@ -722,7 +722,7 @@ to figure it out from scratch.</p>
  as appropriate, e.g. if you write the action routine PaintSub, which 
 may cause a transparent container to lose its transparency, the action 
 routine must set <code>scope_modified</code> when this happens.</p>
-<div class="markdown-heading"><h3 class="heading-element">Scope Routines</h3><a id="user-content-scope-routines" class="anchor" aria-label="Permalink: Scope Routines" href="https://github.com/johanberntsson/PunyInform/wiki/manual#scope-routines"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The routines ScopeCeiling, LoopOverScope, ScopeWithin, TestScope and ObjectIsUntouchable are implemented as described in DM4.</p>
+<div class="markdown-heading"><h3 class="heading-element">Scope Routines</h3><a id="user-content-scope-routines" class="anchor" aria-label="Permalink: Scope Routines" href="https://github.com/Kozelek/PunyInformES/wiki/manual#scope-routines"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The routines ScopeCeiling, LoopOverScope, ScopeWithin, TestScope and ObjectIsUntouchable are implemented as described in DM4.</p>
 <p>You can use the <code>InScope(actor)</code> entry point routine to affect what's in scope. In this routine, you typically want to use the <code>scope_reason</code> global variable to affect scope only as needed. It works as documented in DM4, except that <code>scope_reason</code> will never have the value <code>TALKING_REASON</code>. Instead, the value <code>PARSING_REASON</code>
  is used even when figuring out what actors/objects you can talk to. 
 E.g. if you want to allow the player to talk to an object called Hal 
@@ -761,7 +761,7 @@ Object -&gt; "apollo"
 [ QuerySub; noun.description();];
 Verb 'what' * 'is'/'was' scope=QueryTopic -&gt; Query;
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
-    </div></div><div class="markdown-heading"><h3 class="heading-element">Manual Scope (updates)</h3><a id="user-content-manual-scope-updates" class="anchor" aria-label="Permalink: Manual Scope (updates)" href="https://github.com/johanberntsson/PunyInform/wiki/manual#manual-scope-updates"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>As stated above, whenever the library calls user-supplied code, e.g. a <code>before</code>
+    </div></div><div class="markdown-heading"><h3 class="heading-element">Manual Scope (updates)</h3><a id="user-content-manual-scope-updates" class="anchor" aria-label="Permalink: Manual Scope (updates)" href="https://github.com/Kozelek/PunyInformES/wiki/manual#manual-scope-updates"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>As stated above, whenever the library calls user-supplied code, e.g. a <code>before</code>
  routine, it has to assume that the routine may have done something that
  affects what's in scope, even though most of the time this isn't true.</p>
 <p>If you want your game to be faster, you can tell the library to don't
@@ -782,7 +782,7 @@ anything which may affect scope. You do this by defining the constant <code>OPTI
         ],
     has container openable transparent;
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
-    </div></div><div class="markdown-heading"><h3 class="heading-element">Manual Scope Boost</h3><a id="user-content-manual-scope-boost" class="anchor" aria-label="Permalink: Manual Scope Boost" href="https://github.com/johanberntsson/PunyInform/wiki/manual#manual-scope-boost"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If
+    </div></div><div class="markdown-heading"><h3 class="heading-element">Manual Scope Boost</h3><a id="user-content-manual-scope-boost" class="anchor" aria-label="Permalink: Manual Scope Boost" href="https://github.com/Kozelek/PunyInformES/wiki/manual#manual-scope-boost"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If
  you are using manual scope updates, there is another option you can 
 benefit from, called Manual Scope Boost. You enable it by defining the 
 constant <code>OPTIONAL_MANUAL_SCOPE_BOOST</code>. Enabling this is a good idea if you think the player <em>will often be in a situation</em> where they try many things without changes to what's in scope, and <em>at least one</em> of the following is true:</p>
@@ -810,9 +810,9 @@ is always in scope) has an <code>each_turn</code> routine, but only one or two s
  Analysis: In this case it's pointless to use manual scope boost, as all
  three of these steps will need to be run anyway almost all of the time.</p>
 <p>If you want to see how often the different steps can be skipped as you play your game, define both <code>OPTIONAL_MANUAL_SCOPE_BOOST</code> and <code>DEBUG_MANUAL_SCOPE_BOOST</code>, and you'll get messages saying when these stages are run and when they are skipped.</p>
-<div class="markdown-heading"><h2 class="heading-element">Parser</h2><a id="user-content-parser" class="anchor" aria-label="Permalink: Parser" href="https://github.com/johanberntsson/PunyInform/wiki/manual#parser"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The parser is to a large extent compatible with the parser in the standard library, for example <code>wn</code>, <code>NextWord()</code> and <code>NextWordStopped()</code> are implemented, and <code>noun</code>/<code>second</code>/<code>inp1</code>/<code>inp2</code>/<code>special_number</code>/<code>parsed_number</code> work the same.</p>
+<div class="markdown-heading"><h2 class="heading-element">Parser</h2><a id="user-content-parser" class="anchor" aria-label="Permalink: Parser" href="https://github.com/Kozelek/PunyInformES/wiki/manual#parser"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The parser is to a large extent compatible with the parser in the standard library, for example <code>wn</code>, <code>NextWord()</code> and <code>NextWordStopped()</code> are implemented, and <code>noun</code>/<code>second</code>/<code>inp1</code>/<code>inp2</code>/<code>special_number</code>/<code>parsed_number</code> work the same.</p>
 <p>General parse routines are supported with the exception of <code>GRP_REPARSE</code> which isn't supported. The reason for this is that version 3 games cannot retokenise the input from the reconstructed string.</p>
-<div class="markdown-heading"><h3 class="heading-element">ChooseObjectsFinal</h3><a id="user-content-chooseobjectsfinal" class="anchor" aria-label="Permalink: ChooseObjectsFinal" href="https://github.com/johanberntsson/PunyInform/wiki/manual#chooseobjectsfinal"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform supports an entry point routine called <code>ChooseObjectsFinal</code>.
+<div class="markdown-heading"><h3 class="heading-element">ChooseObjectsFinal</h3><a id="user-content-chooseobjectsfinal" class="anchor" aria-label="Permalink: ChooseObjectsFinal" href="https://github.com/Kozelek/PunyInformES/wiki/manual#chooseobjectsfinal"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform supports an entry point routine called <code>ChooseObjectsFinal</code>.
  This allows the game author to have a say at the final stage of picking
  an object when the player is vague. Among other things, this can be 
 used to create a game with indistinguishable objects, see the file 
@@ -859,7 +859,7 @@ decreased by one.</li>
     }
 ];
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
-    </div></div><div class="markdown-heading"><h3 class="heading-element">ParseToken</h3><a id="user-content-parsetoken" class="anchor" aria-label="Permalink: ParseToken" href="https://github.com/johanberntsson/PunyInform/wiki/manual#parsetoken"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The
+    </div></div><div class="markdown-heading"><h3 class="heading-element">ParseToken</h3><a id="user-content-parsetoken" class="anchor" aria-label="Permalink: ParseToken" href="https://github.com/Kozelek/PunyInformES/wiki/manual#parsetoken"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The
  ParseToken library routine may be of limited use, but DM4 gives two 
 examples of ways to use it. Both these examples can be implemented in 
 PunyInform as well, but the constants are named differently.</p>
@@ -872,7 +872,7 @@ GPR_MULTIHELD, GPR_MULTIEXCEPT, GPR_MULTIINSIDE, and GPR_CREATURE. These
  return values are also supported in PunyInform and cause the parser to 
 try to reparse the current token as a NOUN_OBJECT for GPR_NOUN, as a 
 HELD_OBJECT for GRP_HELD and so on.</p>
-<div class="markdown-heading"><h2 class="heading-element">Colours</h2><a id="user-content-colours" class="anchor" aria-label="Permalink: Colours" href="https://github.com/johanberntsson/PunyInform/wiki/manual#colours"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>When
+<div class="markdown-heading"><h2 class="heading-element">Colours</h2><a id="user-content-colours" class="anchor" aria-label="Permalink: Colours" href="https://github.com/Kozelek/PunyInformES/wiki/manual#colours"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>When
  writing a game in z5 or z8 format, it's possible to change the colour 
 of text and background. PunyInform provides some support for this. There
  is an example of how to do this in howto/colours.inf in the PunyInform 
@@ -919,7 +919,7 @@ recommended you stick to these colour combinations, which all work fine:</p>
 <li>Cyan background: Black, white, green foreground</li>
 <li>White background: Black, red, green, blue, magenta, cyan foreground</li>
 </ul>
-<div class="markdown-heading"><h2 class="heading-element">In-Game Comment Support</h2><a id="user-content-in-game-comment-support" class="anchor" aria-label="Permalink: In-Game Comment Support" href="https://github.com/johanberntsson/PunyInform/wiki/manual#in-game-comment-support"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If
+<div class="markdown-heading"><h2 class="heading-element">In-Game Comment Support</h2><a id="user-content-in-game-comment-support" class="anchor" aria-label="Permalink: In-Game Comment Support" href="https://github.com/Kozelek/PunyInformES/wiki/manual#in-game-comment-support"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If
  a line of input begins with an asterisk (*), it will be treated as a 
 comment and ignored by the game. The game will simply display a message 
 and prompt the player for another input.</p>
@@ -927,7 +927,7 @@ and prompt the player for another input.</p>
 transcript mode is active. Comments will be included in the transcript, 
 making it easy to search for them and review both the notes and the 
 gameplay context in which they were added.</p>
-<div class="markdown-heading"><h2 class="heading-element">Unsupported Properties and Attributes</h2><a id="user-content-unsupported-properties-and-attributes" class="anchor" aria-label="Permalink: Unsupported Properties and Attributes" href="https://github.com/johanberntsson/PunyInform/wiki/manual#unsupported-properties-and-attributes"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform lacks support for a few properties and attributes which the standard library support:</p>
+<div class="markdown-heading"><h2 class="heading-element">Unsupported Properties and Attributes</h2><a id="user-content-unsupported-properties-and-attributes" class="anchor" aria-label="Permalink: Unsupported Properties and Attributes" href="https://github.com/Kozelek/PunyInformES/wiki/manual#unsupported-properties-and-attributes"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform lacks support for a few properties and attributes which the standard library support:</p>
 <ul>
 <li>Properties <code>articles</code> and <code>short_name_indef</code>: These are intended for use with languages other than English, something PunyInform doesn't support.</li>
 <li>Property <code>plural</code>: This is intended for use with identical objects, something PunyInform doesn't support.</li>
@@ -939,12 +939,12 @@ individual property. If you use it heavily, you may want to make it a
 common property. To do this, just add <code>Property number;</code> right after including "globals.h".</li>
 <li>Attribute <code>male</code>: If you define an animate object and don't give it <code>female</code> or <code>neuter</code>, it will be considered male automatically. This is done to leave one more attribute free for the game author's use.</li>
 </ul>
-<div class="markdown-heading"><h1 class="heading-element">Programming Advice</h1><a id="user-content-programming-advice" class="anchor" aria-label="Permalink: Programming Advice" href="https://github.com/johanberntsson/PunyInform/wiki/manual#programming-advice"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><div class="markdown-heading"><h2 class="heading-element">Error messages</h2><a id="user-content-error-messages" class="anchor" aria-label="Permalink: Error messages" href="https://github.com/johanberntsson/PunyInform/wiki/manual#error-messages"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The
+<div class="markdown-heading"><h1 class="heading-element">Programming Advice</h1><a id="user-content-programming-advice" class="anchor" aria-label="Permalink: Programming Advice" href="https://github.com/Kozelek/PunyInformES/wiki/manual#programming-advice"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><div class="markdown-heading"><h2 class="heading-element">Error messages</h2><a id="user-content-error-messages" class="anchor" aria-label="Permalink: Error messages" href="https://github.com/Kozelek/PunyInformES/wiki/manual#error-messages"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The
  Inform standard veneer routine for printing informative messages for 
 all sorts of runtime errors that can occur is replaced with a simpler 
 routine in PunyInform, saving about 1.5 KB. However, the original 
 routine is used if the constant RUNTIME_ERRORS is set to 2.</p>
-<div class="markdown-heading"><h2 class="heading-element">Debugging</h2><a id="user-content-debugging" class="anchor" aria-label="Permalink: Debugging" href="https://github.com/johanberntsson/PunyInform/wiki/manual#debugging"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>By defining the constant <code>DEBUG</code>
+<div class="markdown-heading"><h2 class="heading-element">Debugging</h2><a id="user-content-debugging" class="anchor" aria-label="Permalink: Debugging" href="https://github.com/Kozelek/PunyInformES/wiki/manual#debugging"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>By defining the constant <code>DEBUG</code>
  (or adding -D to the inform 6 compiler commandline), the game is 
 compiled in debug mode. This means a number of meta verbs are available 
 for inspecting the game world and examining which routines and actions 
@@ -964,8 +964,8 @@ are executed. These are the debug verbs supplied:</p>
 <p><em>ROUTINES [on/off]</em> : Show which routines are being executed.</p>
 <p><em>ACTIONS [on/off]</em> : Show which actions are being invoked.</p>
 <p><em>TIMERS [on/off]</em> : Show which timers and daemons are being executed.</p>
-<p><em>DEBUG REACTIVE</em> : Show which object have the reactive attribute but shouldn't and which don't have it but probably should. See <a href="https://github.com/johanberntsson/PunyInform/wiki/manual#the-reactive-attribute">The reactive attribute</a>.</p>
-<div class="markdown-heading"><h3 class="heading-element">DebugParseNameObject</h3><a id="user-content-debugparsenameobject" class="anchor" aria-label="Permalink: DebugParseNameObject" href="https://github.com/johanberntsson/PunyInform/wiki/manual#debugparsenameobject"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Some
+<p><em>DEBUG REACTIVE</em> : Show which object have the reactive attribute but shouldn't and which don't have it but probably should. See <a href="https://github.com/Kozelek/PunyInformES/wiki/manual#the-reactive-attribute">The reactive attribute</a>.</p>
+<div class="markdown-heading"><h3 class="heading-element">DebugParseNameObject</h3><a id="user-content-debugparsenameobject" class="anchor" aria-label="Permalink: DebugParseNameObject" href="https://github.com/Kozelek/PunyInformES/wiki/manual#debugparsenameobject"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Some
  debug verbs take an object or an actor as an argument. The scope for 
 these verbs is unlimited - they can refer to objects which are in a 
 different location or even in no location. It can be hard or even 
@@ -985,7 +985,7 @@ objects:</p>
 #Endif;
 
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
-    </div></div><div class="markdown-heading"><h2 class="heading-element">Customizing the Library</h2><a id="user-content-customizing-the-library" class="anchor" aria-label="Permalink: Customizing the Library" href="https://github.com/johanberntsson/PunyInform/wiki/manual#customizing-the-library"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
+    </div></div><div class="markdown-heading"><h2 class="heading-element">Customizing the Library</h2><a id="user-content-customizing-the-library" class="anchor" aria-label="Permalink: Customizing the Library" href="https://github.com/Kozelek/PunyInformES/wiki/manual#customizing-the-library"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
  is designed to be as small as possible to run well on old computers, 
 and some features that add to the size have been made optional. If you 
 want to enable these features, add a line like <code>Constant OPTIONAL_GUESS_MISSING_NOUN;</code>
@@ -994,7 +994,7 @@ want to enable these features, add a line like <code>Constant OPTIONAL_GUESS_MIS
 default values, which may also affect the library size. Finally you can 
 use abbreviations to reduce the game size further.</p>
 <p>These customizations are described in detail in the following sections.</p>
-<div class="markdown-heading"><h3 class="heading-element">Optionals</h3><a id="user-content-optionals" class="anchor" aria-label="Permalink: Optionals" href="https://github.com/johanberntsson/PunyInform/wiki/manual#optionals"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The optional parts of PunyInform can be enabled with these constants:</p>
+<div class="markdown-heading"><h3 class="heading-element">Optionals</h3><a id="user-content-optionals" class="anchor" aria-label="Permalink: Optionals" href="https://github.com/Kozelek/PunyInformES/wiki/manual#optionals"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>The optional parts of PunyInform can be enabled with these constants:</p>
 
 Option | Bytes | Comment
 -- | -- | --
@@ -1051,7 +1051,7 @@ OPTIONAL_SIMPLE_ DOORS | 86 | Allow for a simpler way of defining doors. This al
 OPTIONAL_SHIP_ DIRECTIONS | 88 | Add 'fore', 'aft', 'port' and 'starboard' as directions. See Ship Directions for instructions on how to use it.
 
 
-<div class="markdown-heading"><h1 class="heading-element">Appendix G: Runtime Errors</h1><a id="user-content-appendix-g-runtime-errors" class="anchor" aria-label="Permalink: Appendix G: Runtime Errors" href="https://github.com/johanberntsson/PunyInform/wiki/manual#appendix-g-runtime-errors"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
+<div class="markdown-heading"><h1 class="heading-element">Appendix G: Runtime Errors</h1><a id="user-content-appendix-g-runtime-errors" class="anchor" aria-label="Permalink: Appendix G: Runtime Errors" href="https://github.com/Kozelek/PunyInformES/wiki/manual#appendix-g-runtime-errors"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>PunyInform
  has code to check for runtime errors, to detect programming errors 
 either in the library or the game code. To make sure you have the best 
 chances of finding problems in your code during the development and test
@@ -1323,7 +1323,7 @@ Note that you can do both of the above in the same action routine. The message n
 When writing your own action routine, you are responsible for setting scope_modified = true; whenever you do something which may change what's in scope, regardless if you're using OPTIONAL_MANUAL_SCOPE or not.
 Calling action routines
 
-Due to the special handling described in [Writing action routines](https://github.com/johanberntsson/PunyInform/wiki/manual#writing-action-routines), you are adviced never to call action routines directly, e.g. instead of doing LookSub();, you're better off doing <Look>;, as this will ensure before- and after-routines are run as per the normal rules, and any messages the routine means to print will be printed.
+Due to the special handling described in [Writing action routines](https://github.com/Kozelek/PunyInformES/wiki/manual#writing-action-routines), you are adviced never to call action routines directly, e.g. instead of doing LookSub();, you're better off doing <Look>;, as this will ensure before- and after-routines are run as per the normal rules, and any messages the routine means to print will be printed.
 Moving Objects
 
 If you move an object into the player's possession in your own code, like move Screwdriver to player;, you should always do update_moved = true;. This is necessary to have PunyInform update the moved attribute and, when applicable, score points for the object being picked up. If you issue a ##Take action or some action that does an implicit take, you don't need to bother with this.
@@ -1402,7 +1402,7 @@ The library defines list_together as a common property. If you'd rather make it 
 
 Look at the file howto/list_together.inf for some examples on how list_together can be used. The library doesn't really support indistiguishable objects, but can be made to support it, with some limitations. See file howto/indistinguishable.inf for an example of how to do this.
 
-Note: OPTIONAL_LANGUAGE_NUMBER and OPTIONAL_ALLOW_WRITTEN_NUMBERS have some overlap. If you define both, the cost is 32 bytes less than what is stated in the chapter [Customizing the library](https://github.com/johanberntsson/PunyInform/wiki/manual#Customizing-the-library).
+Note: OPTIONAL_LANGUAGE_NUMBER and OPTIONAL_ALLOW_WRITTEN_NUMBERS have some overlap. If you define both, the cost is 32 bytes less than what is stated in the chapter [Customizing the library](https://github.com/Kozelek/PunyInformES/wiki/manual#Customizing-the-library).
 Printing the Contents of an Object
 
 The standard library provides the routine WriteListFrom(). PunyInform provides PrintContents() instead. While not quite as versatile as WriteListFrom, it's meant to be easy to use, easy to remember how to use, and powerful enough to cover the needs for most situations. This is how it works:
@@ -1583,7 +1583,7 @@ Include "puny.h";
 
 For z3 games, the layout of the statusline is controlled by the interpreter and not the library. You can only choose between displaying time or score. For z5 and z8 games, PunyInform has its own implementation of the statusline, and it differs a bit from the standard library's implementation:
 
-    The statusline routine is responsible for printing newline characters when the game starts. See [DrawStatusLine: Printing newlines](https://github.com/johanberntsson/PunyInform/wiki/manual#drawstatusline-printing-newlines).
+    The statusline routine is responsible for printing newline characters when the game starts. See [DrawStatusLine: Printing newlines](https://github.com/Kozelek/PunyInformES/wiki/manual#drawstatusline-printing-newlines).
     The statusline is printed using a lot fewer instructions, making it render noticably faster on slow machines.
     PunyInform's statusline routine can be made to print the new contents of the statusline without printing spaces over the old contents first, to eliminate the blinking appearance on slower machines. To do this, define OPTIONAL_NON_FLASHING_STATUSLINE. Unfortunately, the code for this version of the statusline routine must read the cursor position, something that a few older interpreters can't do correctly. So, for maximum compatibility, stick with the default statusline.
     The statusline adapts to different screen widths by selecting one of five different layouts to, in addition to the room name, show score and moves, only score or nothing.
@@ -1613,7 +1613,7 @@ If the game has added points in code, like score = score + 10;, The "full score"
 
 If OPTIONAL_FULL_SCORE is enabled, you can also choose to define TASKS_PROVIDED to enable support for tasks. Read DM4 for details on how to use this.
 
-If constant NO_SCORE is defined, no scoring mechanism is included. If it's a z3 game and the statusline is of type "score", a score is displayed on the statusline. The interpreter is responsible for showing the statusline in z3, and it can't be made not to show a value for score, unless it is set to show the time on the statusline. If the constant NO_SCORE is defined, the value of this constant (default is 0) is shown as the score on the statusline. Also see chapter [Statusline](https://github.com/johanberntsson/PunyInform/wiki/manual#Statusline)
+If constant NO_SCORE is defined, no scoring mechanism is included. If it's a z3 game and the statusline is of type "score", a score is displayed on the statusline. The interpreter is responsible for showing the statusline in z3, and it can't be made not to show a value for score, unless it is set to show the time on the statusline. If the constant NO_SCORE is defined, the value of this constant (default is 0) is shown as the score on the statusline. Also see chapter [Statusline](https://github.com/Kozelek/PunyInformES/wiki/manual#Statusline)
 Moves / Turns
 
 The global variable turns has the value -1 until the first turn starts. This allows user-supplied code being invoked during initialization and the first room description to act differently based on this.
@@ -1941,7 +1941,7 @@ ACTIONS [on/off] : Show which actions are being invoked.
 
 TIMERS [on/off] : Show which timers and daemons are being executed.
 
-DEBUG REACTIVE : Show which object have the reactive attribute but shouldn't and which don't have it but probably should. See [The reactive attribute](https://github.com/johanberntsson/PunyInform/wiki/manual#the-reactive-attribute).
+DEBUG REACTIVE : Show which object have the reactive attribute but shouldn't and which don't have it but probably should. See [The reactive attribute](https://github.com/Kozelek/PunyInformES/wiki/manual#the-reactive-attribute).
 DebugParseNameObject
 
 Some debug verbs take an object or an actor as an argument. The scope for these verbs is unlimited - they can refer to objects which are in a different location or even in no location. It can be hard or even impossible for the parser to decide if an object which doesn't have a parent is a room or a normal object. This causes problems when an object has a parse_name routine. If you have problems referring to an object which has a parse_name routine and may lack a parent in the object tree, you can create a routine called DebugParseNameObject(obj) to help out. It should return true for every such object and false for other objects. It's okay if it returns true for other normal objects, but it must never return true for a room. Example implementation which returns true for the three objects in the list and false for all other objects:
@@ -1974,7 +1974,7 @@ OPTIONAL_SL_NO_ MOVES 	-36 	Don't show moves on the statusline in z5+ games.
 		
 OPTIONAL_ALLOW_ WRITTEN_NUMBERS 	260 	Enable parsing of 'one', 'two' etc as numbers.
 		
-OPTIONAL_ LANGUAGE_NUMBER 	168 	Add the routine LanguageNumber(n) to print a number with words, taking DIALECT_US into account. Can be used with OPTIONAL_LIST_TOGETHER. See [list_together and LanguageNumber](https://github.com/johanberntsson/PunyInform/wiki/manual#list_together-and-LanguageNumber) for some notes on this.
+OPTIONAL_ LANGUAGE_NUMBER 	168 	Add the routine LanguageNumber(n) to print a number with words, taking DIALECT_US into account. Can be used with OPTIONAL_LIST_TOGETHER. See [list_together and LanguageNumber](https://github.com/Kozelek/PunyInformES/wiki/manual#list_together-and-LanguageNumber) for some notes on this.
 		
 OPTIONAL_ NON_FLASHING_ STATUSLINE 	44 	Use an alternate statutsline routine for z5, which doesn't fill the statusline with reverse spaces before printing the statusline information. This alternate version is slightly faster, but it's not compatible with some old interpreters (MaxZip on MacOS and Infocom's interpreter for Amiga, maybe others as well.)
 		
@@ -1990,13 +1990,13 @@ OPTIONAL_FULL_ SCORE 	244 	Add the fullscore verb, and optional support for task
 		
 OPTIONAL_GUESS_ MISSING_NOUN 	406 	Add code to guess missing parts of an incomplete input, such as a door when typing only 'open', and accepting the input with a "(assuming the wooden door)" message.
 		
-OPTIONAL_LIST_ TOGETHER 	598 	Support the list_together property for grouping similar objects in lists. See [list_together and LanguageNumber](https://github.com/johanberntsson/PunyInform/wiki/manual#list_together-and-LanguageNumber) for some notes on usage.
+OPTIONAL_LIST_ TOGETHER 	598 	Support the list_together property for grouping similar objects in lists. See [list_together and LanguageNumber](https://github.com/Kozelek/PunyInformES/wiki/manual#list_together-and-LanguageNumber) for some notes on usage.
 		
-OPTIONAL_MANUAL_ REACTIVE 	-42 	Leave it to the author to set the reactive attribute, for faster game start. See [The reactive attribute](https://github.com/johanberntsson/PunyInform/wiki/manual#the-reactive-attribute) for instructions on how to use it.
+OPTIONAL_MANUAL_ REACTIVE 	-42 	Leave it to the author to set the reactive attribute, for faster game start. See [The reactive attribute](https://github.com/Kozelek/PunyInformES/wiki/manual#the-reactive-attribute) for instructions on how to use it.
 		
-OPTIONAL_MANUAL_ SCOPE 	-4 	Let the game code say when scope needs to be updated, for better performance. See [Manual Scope](https://github.com/johanberntsson/PunyInform/wiki/manual#manual-scope-updates) for instructions on how to use it.
+OPTIONAL_MANUAL_ SCOPE 	-4 	Let the game code say when scope needs to be updated, for better performance. See [Manual Scope](https://github.com/Kozelek/PunyInformES/wiki/manual#manual-scope-updates) for instructions on how to use it.
 		
-OPTIONAL_MANUAL_ SCOPE_BOOST 	30 	Look for opportunities to skip checking react_before, react_after and each_turn. See [Manual Scope Boost](https://github.com/johanberntsson/PunyInform/wiki/manual#manual-scope-boost) for instructions on how to use it.
+OPTIONAL_MANUAL_ SCOPE_BOOST 	30 	Look for opportunities to skip checking react_before, react_after and each_turn. See [Manual Scope Boost](https://github.com/Kozelek/PunyInformES/wiki/manual#manual-scope-boost) for instructions on how to use it.
 		
 OPTIONAL_NO_ DARKNESS 	-322 	Skip support for light and darkness - there is always light everywhere. Unlike most of the optionals, this one makes the game smaller. Also, it stops the library from defining the light attribute.
 		
@@ -2006,13 +2006,13 @@ OPTIONAL_PRINT_ SCENERY_CONTENTS 	82 	Have 'look' show what is in/on containers 
 		
 OPTIONAL_PROVIDE_ UNDO 	240 	Add undo functionality (z5 and z8 only).
 		
-OPTIONAL_REACTIVE_ PARSE_NAME 	16 	Let objects which provide parse_name have the reactive attribute. See [The reactive attribute](https://github.com/johanberntsson/PunyInform/wiki/manual#the-reactive-attribute) for instructions on how to use it.
+OPTIONAL_REACTIVE_ PARSE_NAME 	16 	Let objects which provide parse_name have the reactive attribute. See [The reactive attribute](https://github.com/Kozelek/PunyInformES/wiki/manual#the-reactive-attribute) for instructions on how to use it.
 		
 OPTIONAL_SCORED 	20 	Add support for the scored attribute as described in DM4.
 		
-OPTIONAL_SIMPLE_ DOORS 	86 	Allow for a simpler way of defining doors. This also ends up saving space if you have more than three doors that use this mechanism. See [Doors](https://github.com/johanberntsson/PunyInform/wiki/manual#doors) for instructions on how to use it.
+OPTIONAL_SIMPLE_ DOORS 	86 	Allow for a simpler way of defining doors. This also ends up saving space if you have more than three doors that use this mechanism. See [Doors](https://github.com/Kozelek/PunyInformES/wiki/manual#doors) for instructions on how to use it.
 		
-OPTIONAL_SHIP_ DIRECTIONS 	88 	Add 'fore', 'aft', 'port' and 'starboard' as directions. See [Ship Directions](https://github.com/johanberntsson/PunyInform/wiki/manual#ship-directions) for instructions on how to use it.
+OPTIONAL_SHIP_ DIRECTIONS 	88 	Add 'fore', 'aft', 'port' and 'starboard' as directions. See [Ship Directions](https://github.com/Kozelek/PunyInformES/wiki/manual#ship-directions) for instructions on how to use it.
 Parameters
 
 The parameters listed in the table below can be adjusted in a game by defining them before globals.h is included.
@@ -2525,8 +2525,8 @@ These library routines are supported by PunyInform, as described in DM4.
 Library Routine 	Comment
 Banner 	
 CommonAncestor 	
-DrawStatusLine 	Not available in z3 games. Also note: this routine has an added resposibility compared to the standard library, see [DrawStatusLine: Printing newlines](https://github.com/johanberntsson/PunyInform/wiki/manual#drawstatusline-printing-newlines).
-LanguageNumber 	Optional. See [list_together and LanguageNumber](https://github.com/johanberntsson/PunyInform/wiki/manual#list_together-and-languagenumber).
+DrawStatusLine 	Not available in z3 games. Also note: this routine has an added resposibility compared to the standard library, see [DrawStatusLine: Printing newlines](https://github.com/Kozelek/PunyInformES/wiki/manual#drawstatusline-printing-newlines).
+LanguageNumber 	Optional. See [list_together and LanguageNumber](https://github.com/Kozelek/PunyInformES/wiki/manual#list_together-and-languagenumber).
 IndirectlyContains 	
 LoopOverScope 	
 MoveFloatingObjects 	
@@ -2534,7 +2534,7 @@ NextWord
 NextWordStopped 	
 ObjectIsUntouchable 	
 PlayerTo 	
-[ParseToken](https://github.com/johanberntsson/PunyInform/wiki/manual#ParseToken) 	See ParseToken
+[ParseToken](https://github.com/Kozelek/PunyInformES/wiki/manual#ParseToken) 	See ParseToken
 PlaceInScope 	
 PronounNotice 	
 SetTime 	
@@ -2548,7 +2548,7 @@ YesOrNo
 
 These library routines are not supported
 Library Routine 	Comment
-AllowPushDir 	See [Direction Handling](https://github.com/johanberntsson/PunyInform/wiki/manual#direction-handling)
+AllowPushDir 	See [Direction Handling](https://github.com/Kozelek/PunyInformES/wiki/manual#direction-handling)
 Entry Point Routines
 
 These entry point routines are supported by PunyInform, as described in the DM4.
@@ -2589,10 +2589,10 @@ PunyInform Entry Point Routines
 
 These entry point routines are supported by PunyInform, but not by the standard library.
 Entry Point Routine 	Comment
-[ChooseObjectsFinal](https://github.com/johanberntsson/PunyInform/wiki/manual#chooseobjectsfinal) 	See ChooseObjectsFinal
-[DebugParseNameObject](https://github.com/johanberntsson/PunyInform/wiki/manual#debugparsenameobject) 	See DebugParseNameObject
-DisallowTakeAnimate 	See [Animate Objects](https://github.com/johanberntsson/PunyInform/wiki/manual#animate-objects)
-LibraryMessages 	See [Library Messages and Customization](https://github.com/johanberntsson/PunyInform/wiki/manual#library-messages-and-customization)
+[ChooseObjectsFinal](https://github.com/Kozelek/PunyInformES/wiki/manual#chooseobjectsfinal) 	See ChooseObjectsFinal
+[DebugParseNameObject](https://github.com/Kozelek/PunyInformES/wiki/manual#debugparsenameobject) 	See DebugParseNameObject
+DisallowTakeAnimate 	See [Animate Objects](https://github.com/Kozelek/PunyInformES/wiki/manual#animate-objects)
+LibraryMessages 	See [Library Messages and Customization](https://github.com/Kozelek/PunyInformES/wiki/manual#library-messages-and-customization)
 Additional Public Routines
 
 These routines are supported by both the standard library and PunyInform, but are not documented in DM4.
@@ -2617,9 +2617,9 @@ FastSpaces 	Prints the specified number of spaces in an efficient manner.
 ImplicitDisrobeIfWorn 	Take off the object if worn by actor, which must be player
 ImplicitGrabIfNotHeld 	Take the object if not held by actor, which must be player
 OnOff 	Printing-rule
-Object[Capacity](https://github.com/johanberntsson/PunyInform/wiki/manual#capacity) 	See Capacity
-PrintContents 	See [Printing the Contents of an Object](https://github.com/johanberntsson/PunyInform/wiki/manual#printing-the-contents-of-an-object)
-PrintContentsFromR 	See [Printing the Contents of an Object](https://github.com/johanberntsson/PunyInform/wiki/manual#printing-the-contents-of-an-object)
+Object[Capacity](https://github.com/Kozelek/PunyInformES/wiki/manual#capacity) 	See Capacity
+PrintContents 	See [Printing the Contents of an Object](https://github.com/Kozelek/PunyInformES/wiki/manual#printing-the-contents-of-an-object)
+PrintContentsFromR 	See [Printing the Contents of an Object](https://github.com/Kozelek/PunyInformES/wiki/manual#printing-the-contents-of-an-object)
 PrintMsg 	
 RunTimeError 	
 SingularS 	Printing-rule
@@ -2676,11 +2676,11 @@ The properties articles, number, plural and short_name_indef, which are supporte
 
     The capacity property doesn't have a default value in PunyInform. To check the capacity of an object, call ObjectCapacity(object). If the object has a value, it's returned (unless the value is a routine, in which case it is executed and the return value is returned). If the object doesn't have a value for capacity, the value DEFAULT_CAPACITY is returned. This value is 100, unless you have defined it to be something else.
 
-    list_together is only used if OPTIONAL_LIST_TOGETHER is defined. It is a common property, unless you declare it as an individual property using Property individual [list_together](https://github.com/johanberntsson/PunyInform/wiki/manual#list_together);. Read more about list_together in list_together.
+    list_together is only used if OPTIONAL_LIST_TOGETHER is defined. It is a common property, unless you declare it as an individual property using Property individual [list_together](https://github.com/Kozelek/PunyInformES/wiki/manual#list_together);. Read more about list_together in list_together.
 
     The parse_name property works as described in DM4 except that, since PunyInform doesn't support identical objects, it is never called to check whether or not two objects which share the same parse_name routine are identical.
 
-    timer_order is only used if OPTIONAL_ORDERED_TIMERS is defined. It is an individual property, unless you declare it as a common property using Property timer_order;. Read more about ordered timers in [Daemons and timers](https://github.com/johanberntsson/PunyInform/wiki/manual#daemons-and-timers).
+    timer_order is only used if OPTIONAL_ORDERED_TIMERS is defined. It is an individual property, unless you declare it as a common property using Property timer_order;. Read more about ordered timers in [Daemons and timers](https://github.com/Kozelek/PunyInformES/wiki/manual#daemons-and-timers).
 
     The with_key property can also hold a routine. The routine should return false or the object id of the key that fits the lock. When this routine is called, second holds the object currently being considered as a key. This can be used to allow multiple keys fit a lock.
 
@@ -2721,7 +2721,7 @@ worn
 
     light is not defined if OPTIONAL_NO_DARKNESS is defined.
     scored is only defined if OPTIONAL_SCORED is defined.
-    For moved to be updated and scored to be considered, you need to set update_moved to true whenever moving objects into the player's possession in code. See [Moving objects](https://github.com/johanberntsson/PunyInform/wiki/manual#moving-objects).
+    For moved to be updated and scored to be considered, you need to set update_moved to true whenever moving objects into the player's possession in code. See [Moving objects](https://github.com/Kozelek/PunyInformES/wiki/manual#moving-objects).
 
 These attributes are used in the Inform standard library and are listed in DM4, but are not used in PunyInform.
 Attribute 	Comment
@@ -2729,7 +2729,7 @@ male 	not needed, assumed if an object is animate and it is not female or neuter
 
 These attributes are used in PunyInform but not in the Inform standard library.
 Attribute 	Comment
-reactive 	See [The reactive attribute](https://github.com/johanberntsson/PunyInform/wiki/manual#the-reactive-attribute) for instructions
+reactive 	See [The reactive attribute](https://github.com/Kozelek/PunyInformES/wiki/manual#the-reactive-attribute) for instructions
 Appendix D: List of Variables
 
 These variables are the same as in DM4.
@@ -2765,7 +2765,7 @@ parser_one
 parser_two 	
 real_location 	
 receive_action 	
-scope_reason 	TALKING_REASON is not used, see [Scope](https://github.com/johanberntsson/PunyInform/wiki/manual#scope)
+scope_reason 	TALKING_REASON is not used, see [Scope](https://github.com/Kozelek/PunyInformES/wiki/manual#scope)
 scope_stage 	
 score 	
 second 	
